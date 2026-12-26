@@ -1,0 +1,26 @@
+{
+ "synthetic": true,
+ "months": 10,
+ "booked_invoices": 3944,
+ "results": {
+  "Exact lookup": {
+   "problems": 1408,
+   "problems_found": 1108,
+   "missed": [
+    "blocked",
+    "tax_head"
+   ],
+   "clean": 2536,
+   "needless_reviews": 524,
+   "missed_tax_paise": 777433170
+  },
+  "itc-guard": {
+   "problems": 1408,
+   "problems_found": 1408,
+   "missed": [],
+   "clean": 2536,
+   "needless_reviews": 0,
+   "missed_tax_paise": 0
+  }
+ }
+}
